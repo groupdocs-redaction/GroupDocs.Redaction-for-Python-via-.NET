@@ -1,7 +1,7 @@
 from groupdocs.redaction import Redactor, RedactionStatus
 from groupdocs.redaction.options import SaveOptions
 from groupdocs.redaction.redactions import ImageAreaRedaction, RegionReplacementOptions
-from groupdocs.pydrawing import Color, Point, Size
+from groupdocs.redaction.options.drawing import Color, Point, Size
 
 
 def redact_embedded_images():

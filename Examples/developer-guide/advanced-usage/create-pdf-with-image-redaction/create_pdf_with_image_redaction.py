@@ -3,7 +3,7 @@ from io import BytesIO
 from groupdocs.redaction import Redactor, RedactionStatus
 from groupdocs.redaction.options import RasterizationOptions
 from groupdocs.redaction.redactions import ImageAreaRedaction, RegionReplacementOptions
-from groupdocs.pydrawing import Point, Size, Color
+from groupdocs.redaction.options.drawing import Point, Size, Color
 
 
 def create_pdf_with_image_redaction():

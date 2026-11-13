@@ -6,7 +6,7 @@ from groupdocs.redaction.redactions import ExactPhraseRedaction, ReplacementOpti
 def pre_rasterize_document():
     # Specify the redaction options
     repl_opt = ReplacementOptions("[personal]")
-    ex_red = ExactPhraseRedaction("John Doe", repl_opt)
+    ex_red = ExactPhraseRedaction("Emily Johnson", repl_opt)
 
     # Load the document to be redacted
     with Redactor("./sample.docx") as redactor:

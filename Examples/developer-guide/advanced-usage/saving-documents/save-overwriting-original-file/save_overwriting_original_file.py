@@ -1,7 +1,7 @@
 from groupdocs.redaction import Redactor, RedactionStatus
 from groupdocs.redaction.options import SaveOptions
 from groupdocs.redaction.redactions import ExactPhraseRedaction, ReplacementOptions
-from groupdocs.pydrawing import Color
+from groupdocs.redaction.options.drawing import Color
 
 
 def save_overwriting_original_file():
@@ -10,7 +10,7 @@ def save_overwriting_original_file():
 
     # Specify the redaction options
     repl_opt = ReplacementOptions(color)
-    ex_red = ExactPhraseRedaction("John Doe", repl_opt)
+    ex_red = ExactPhraseRedaction("Emily Johnson", repl_opt)
 
     # Load the document to be redacted
     with Redactor("./sample.docx") as redactor:

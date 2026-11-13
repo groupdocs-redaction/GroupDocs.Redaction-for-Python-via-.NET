@@ -1,28 +1,29 @@
 # GroupDocs.Redaction for Python via .NET - Code Examples
 
-[![banner](https://raw.githubusercontent.com/groupdocs/groupdocs.github.io/master/img/banners/groupdocs-redaction-python-net-banner.png)](https://releases.groupdocs.com/redaction/python-net/)
+[![banner](https://raw.githubusercontent.com/groupdocs/groupdocs.github.io/master/img/banners/groupdocs-redaction-common-banner.png)](https://releases.groupdocs.com/redaction/python-net/)
 
-[Product Page](https://products.groupdocs.com/redaction/python-net/) | [Docs](https://docs.groupdocs.com/redaction/python-net/) | [Demos](https://products.groupdocs.app/redaction/family) | [API Reference](https://reference.groupdocs.com/redaction/python-net/) | [Blog](https://blog.groupdocs.com/category/redaction/) | [Search](https://search.groupdocs.com/) | [Free Support](https://forum.groupdocs.com/c/redaction) | [Temporary License](https://purchase.groupdocs.com/temporary-license)
+[Product Page](https://products.groupdocs.com/redaction/python-net/) | [Docs](https://docs.groupdocs.com/redaction/python-net/) | [Demos](https://products.groupdocs.app/redaction/family) | [API Reference](https://reference.groupdocs.com/redaction/python-net/) | [Blog](https://blog.groupdocs.com/category/redaction/) | [Search](https://search.groupdocs.com/) | [Free Support](https://forum.groupdocs.com/c/redaction/33) | [Temporary License](https://purchase.groupdocs.com/temporary-license)
 
-[GroupDocs.Redaction for Python via .NET](https://products.groupdocs.com/redaction/python-net/) permanently removes sensitive content from documents: redact text by exact phrase or regular expression, scrub or rewrite metadata, cover image areas, remove annotations and pages, and optionally save a rasterized PDF so the underlying data can never be recovered — all on-premise, with no MS Office or OpenOffice installation required.
+[GroupDocs.Redaction for Python via .NET](https://products.groupdocs.com/redaction/python-net/) permanently removes sensitive content from 40+ document and image formats: redact text by exact phrase or regular expression, text in scans through the OCR engine of your choice, metadata, comments, image and page areas, and whole pages, then save the result in its own format or as a rasterized PDF, so the removed data can never be recovered, with no Microsoft Office or other external software required.
 
 ## Features
 
-- **Text Redaction**: Replace or hide text matched by an exact phrase or a regular expression, with a colored overlay or replacement string.
-- **Metadata Redaction**: Erase or rewrite document metadata, either wholesale or filtered by property.
-- **Image Redaction**: Cover selected areas of an image with a solid color and clean embedded image metadata.
-- **Annotation & Page Redaction**: Remove or redact annotations, and delete pages or page ranges.
-- **Rasterized Output**: Optionally flatten the redacted document to a rasterized PDF (with adjustable PDF/A compliance) so redacted content cannot be recovered.
+- **Text Redaction**: Replace or hide text matched by an exact phrase or a regular expression, with a colored box or a replacement string.
+- **Text in Images**: Redact text in scans and embedded images through the OCR engine of your choice, such as Tesseract.
+- **Metadata Redaction**: Erase or rewrite document metadata, wholesale or filtered by property.
+- **Image, Page and Annotation Redaction**: Cover areas of images and pages, remove pages, and rewrite or delete comments.
+- **Review and Previews**: Approve or reject each match in a callback, log what the engine does, and render page previews.
+- **Rasterized Output**: Flatten the redacted document to a rasterized PDF (with PDF/A compliance) so redacted content cannot be recovered.
 - **Redaction Policies**: Describe a reusable set of redactions as a policy and apply it across many documents.
 - **On-Premise**: No MS Office or OpenOffice installation required.
 
 ## Supported File Formats
 
-GroupDocs.Redaction for Python via .NET supports a wide range of file formats, including Word, Excel, PowerPoint, PDF, OpenDocument, and image formats. See the [full list of supported formats](https://docs.groupdocs.com/redaction/python-net/supported-document-formats/) for details.
+GroupDocs.Redaction for Python via .NET supports a wide range of file formats, including Word, Excel, PowerPoint, OpenDocument, PDF, Images, HTML, Markdown, Text, and many others. See the [full list of supported formats](https://docs.groupdocs.com/redaction/python-net/supported-document-formats/) for details.
 
 ## Get Started
 
-1. **Set Up Environment**: Ensure that [Python 3.5+](https://www.python.org/downloads/) is installed on your system.
+1. **Set Up Environment**: Ensure that [Python 3.6+](https://www.python.org/downloads/) is installed on your system. The package itself supports Python 3.5-3.14; the examples use f-strings and need 3.6+.
 
 2. **Get the Code**: Clone or download this repository.
 
@@ -45,15 +46,12 @@ GroupDocs.Redaction for Python via .NET supports a wide range of file formats, i
    Alternatively, download the platform-specific `.whl` file from the [GroupDocs Releases](https://releases.groupdocs.com/redaction/python-net/) website and install it directly (adjust the filename to your platform — `win_amd64`, `manylinux*_x86_64`, `macosx_*_arm64`, `macosx_*_x86_64`):
 
    ```bash
-   pip install ./groupdocs_redaction_net-26.6.0-py3-none-win_amd64.whl
+   pip install ./groupdocs_redaction_net-26.11.0-py3-none-win_amd64.whl
    ```
 
-5. **Configure License (Optional)**: `run_all_examples.py` automatically applies a license when one is available, looking in two places:
+5. **Configure License (Optional)**: `run_all_examples.py` applies a license automatically when the `GROUPDOCS_LIC_PATH` environment variable holds the absolute path of your `.lic` file.
 
-   - The `GROUPDOCS_LIC_PATH` environment variable — set it to the absolute path of your `.lic` file (recommended).
-   - Any `*.lic` file in the repository root.
-
-   With a license applied, examples run with the full feature set; without one, the library runs in evaluation mode (the trial build limits how many documents a single process may open and marks the output). Get a free 30-day [temporary license](https://purchase.groupdocs.com/temporary-license) for evaluation.
+   With a license applied, examples run with the full feature set; without one, a process opens at most 25 documents, saved pages carry an evaluation notice, and long documents are cut short (a rasterized PDF keeps its first 4 pages). Get a free 30-day [temporary license](https://purchase.groupdocs.com/temporary-license) for evaluation.
 
 6. **Run the Examples**: To run all the examples, execute the following command:
 
@@ -65,7 +63,7 @@ GroupDocs.Redaction for Python via .NET supports a wide range of file formats, i
 
 ## Run with Docker
 
-The repository ships a `Dockerfile` that builds a Linux image with Python 3.13, the .NET runtime dependencies (`libicu-dev`, `libgdiplus`, `libfontconfig1`), and the `groupdocs-redaction-net` package preinstalled.
+The repository ships a `Dockerfile` that builds a Linux image with Python 3.13, the system packages the examples need (`libicu-dev`, `libfontconfig1`, `ttf-mscorefonts-installer`, `tesseract-ocr`), and the `groupdocs-redaction-net` package preinstalled.
 
 ```bash
 # Build the image
@@ -104,4 +102,4 @@ We also offer **GroupDocs.Redaction** packages for other platforms:
 
 ---
 
-[Product Page](https://products.groupdocs.com/redaction/python-net/) | [Docs](https://docs.groupdocs.com/redaction/python-net/) | [Demos](https://products.groupdocs.app/redaction/family) | [API Reference](https://reference.groupdocs.com/redaction/python-net/) | [Blog](https://blog.groupdocs.com/category/redaction/) | [Search](https://search.groupdocs.com/) | [Free Support](https://forum.groupdocs.com/c/redaction) | [Temporary License](https://purchase.groupdocs.com/temporary-license)
+[Product Page](https://products.groupdocs.com/redaction/python-net/) | [Docs](https://docs.groupdocs.com/redaction/python-net/) | [Demos](https://products.groupdocs.app/redaction/family) | [API Reference](https://reference.groupdocs.com/redaction/python-net/) | [Blog](https://blog.groupdocs.com/category/redaction/) | [Search](https://search.groupdocs.com/) | [Free Support](https://forum.groupdocs.com/c/redaction/33) | [Temporary License](https://purchase.groupdocs.com/temporary-license)

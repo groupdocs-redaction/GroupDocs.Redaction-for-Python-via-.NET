@@ -1,12 +1,12 @@
 from groupdocs.redaction import Redactor
 from groupdocs.redaction.options import SaveOptions
 from groupdocs.redaction.redactions import ExactPhraseRedaction, ReplacementOptions
-from groupdocs.pydrawing import Color
+from groupdocs.redaction.options.drawing import Color
 
 def hello_world():
-    # Draw a semi-transparent red box over every occurrence of "John Doe"
+    # Draw a semi-transparent red box over every occurrence of "Emily Johnson"
     options = ReplacementOptions(Color.from_argb(128, 255, 0, 0))
-    redaction = ExactPhraseRedaction("John Doe", options)
+    redaction = ExactPhraseRedaction("Emily Johnson", options)
 
     # Load the document, apply the redaction, and save the result
     with Redactor("./sample.docx") as redactor:

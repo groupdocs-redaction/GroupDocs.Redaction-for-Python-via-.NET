@@ -5,7 +5,7 @@ from groupdocs.redaction.redactions import AnnotationRedaction
 
 def redact_annotations():
     # Specify the redaction options: search pattern and replacement string
-    a_red = AnnotationRedaction("(?im:john)", "[redacted]")
+    a_red = AnnotationRedaction("(?im:emily)", "[redacted]")
 
     # Load the document to be redacted
     with Redactor("./annotated.xlsx") as redactor:

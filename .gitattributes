@@ -1,0 +1,48 @@
+# The examples are code: GitHub's Linguist would otherwise count a root Examples/
+# folder as documentation and leave it out of the repository's languages.
+Examples/** linguist-documentation=false
+
+# Sample inputs are stored byte for byte (config inputs_as_binary): a binary file git
+# takes for text would otherwise get its line ends converted.
+Examples/developer-guide/advanced-usage/create-pdf-with-image-redaction/sample.docx -text
+Examples/developer-guide/advanced-usage/extend-supported-extensions-list/sample.dump -text
+Examples/developer-guide/advanced-usage/loading-documents/load-from-local-disc/sample.docx -text
+Examples/developer-guide/advanced-usage/loading-documents/load-from-stream/sample.docx -text
+Examples/developer-guide/advanced-usage/loading-documents/load-password-protected-file/protected.docx -text
+Examples/developer-guide/advanced-usage/loading-documents/load-with-file-type/sample.bin -text
+Examples/developer-guide/advanced-usage/loading-documents/load-with-file-type/sample.docx -text
+Examples/developer-guide/advanced-usage/loading-documents/pre-rasterize/sample.docx -text
+Examples/developer-guide/advanced-usage/loading-documents/use-advanced-logging/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-in-original-format/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-in-rasterized-pdf/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-overwriting-original-file/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-to-stream/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-with-default-options/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/save-word-with-ooxml-compliance/sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/select-specific-pages-for-rasterized-pdf/multipage_sample.docx -text
+Examples/developer-guide/advanced-usage/saving-documents/use-advanced-rasterization-options/sample.docx -text
+Examples/developer-guide/advanced-usage/use-redaction-callback/sample.docx -text
+Examples/developer-guide/advanced-usage/use-redaction-policies/redaction_policy.xml -text
+Examples/developer-guide/advanced-usage/use-redaction-policies/sample.docx -text
+Examples/developer-guide/advanced-usage/using-ocr/ocr-usage-basics/scan.png -text
+Examples/developer-guide/advanced-usage/using-ocr/use-tesseract-ocr/scan.png -text
+Examples/developer-guide/advanced-usage/using-redaction-filters/use-page-area-redaction/multipage_sample.pdf -text
+Examples/developer-guide/advanced-usage/using-redaction-filters/use-pdf-redaction-filters/multipage_sample.pdf -text
+Examples/developer-guide/basic-usage/annotation-redactions/annotated.xlsx -text
+Examples/developer-guide/basic-usage/get-document-page-preview/multipage_sample.docx -text
+Examples/developer-guide/basic-usage/get-file-info/sample.docx -text
+Examples/developer-guide/basic-usage/image-redactions/sample.docx -text
+Examples/developer-guide/basic-usage/image-redactions/sample.jpg -text
+Examples/developer-guide/basic-usage/metadata-redactions/sample.docx -text
+Examples/developer-guide/basic-usage/redaction-basics/sample.docx -text
+Examples/developer-guide/basic-usage/remove-page-redactions/multipage_sample.pdf -text
+Examples/developer-guide/basic-usage/remove-page-redactions/sample.gif -text
+Examples/developer-guide/basic-usage/spreadsheet-redactions/sample.xlsx -text
+Examples/developer-guide/basic-usage/text-redactions/arabic.pdf -text
+Examples/developer-guide/basic-usage/text-redactions/sample.docx -text
+Examples/developer-guide/basic-usage/text-redactions/sample.pdf -text
+Examples/getting-started/hello-world/sample.docx -text
+Examples/getting-started/quick-start-guide/sample.docx -text
+Examples/getting-started/quick-start-guide/sample.pdf -text
+Examples/getting-started/quick-start-guide/sample.xlsx -text
+Examples/product-overview/sample.docx -text

@@ -7,8 +7,9 @@ def set_license_from_file():
 
     # Apply the license before using any redaction features
     if os.path.exists(license_path):
-        License().set_license(license_path)
-        print("License set successfully.")
+        license = License()
+        license.set_license(license_path)
+        print("License set successfully:", license.is_licensed)
     else:
         print("License file not found. Running in evaluation mode.")
 

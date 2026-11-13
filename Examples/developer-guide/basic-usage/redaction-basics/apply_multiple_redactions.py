@@ -8,7 +8,7 @@ from groupdocs.redaction.redactions import (
     EraseMetadataRedaction,
     MetadataFilters,
 )
-from groupdocs.pydrawing import Color
+from groupdocs.redaction.options.drawing import Color
 
 
 def apply_multiple_redactions():
@@ -17,7 +17,7 @@ def apply_multiple_redactions():
 
     # Provide a list of redactions to apply in order
     redaction_list = [
-        ExactPhraseRedaction("John Doe", ReplacementOptions("[Client]")),
+        ExactPhraseRedaction("Emily Johnson", ReplacementOptions("[Client]")),
         RegexRedaction("Redaction", ReplacementOptions("[Product]")),
         RegexRedaction("\\d{2}\\s*\\d{2}[^\\d]*\\d{6}", ReplacementOptions(color)),
         DeleteAnnotationRedaction(),

@@ -7,7 +7,7 @@ from groupdocs.redaction.redactions import (
     EraseMetadataRedaction,
     MetadataFilters,
 )
-from groupdocs.pydrawing import Color
+from groupdocs.redaction.options.drawing import Color
 
 
 def create_redaction_policy():

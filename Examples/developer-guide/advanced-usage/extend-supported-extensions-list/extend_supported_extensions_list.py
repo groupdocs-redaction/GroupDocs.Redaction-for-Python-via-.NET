@@ -14,7 +14,7 @@ def extend_supported_extensions_list():
 
     # Specify the redaction options
     repl_opt = ReplacementOptions("[redacted]")
-    ex_red = ExactPhraseRedaction("dolor", repl_opt)
+    ex_red = ExactPhraseRedaction("Emily Johnson", repl_opt)
 
     # Load the document with the newly supported extension
     with Redactor("./sample.dump") as redactor:

@@ -7,7 +7,7 @@ from groupdocs.redaction.redactions import (
     PageAreaFilter,
     PageSeekOrigin,
 )
-from groupdocs.pydrawing import Point, Size
+from groupdocs.redaction.options.drawing import Point, Size
 
 
 def use_pdf_redaction_filters():

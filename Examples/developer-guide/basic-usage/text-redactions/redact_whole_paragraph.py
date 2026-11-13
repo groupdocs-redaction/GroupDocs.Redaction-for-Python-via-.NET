@@ -1,7 +1,7 @@
 from groupdocs.redaction import Redactor
 from groupdocs.redaction.options import SaveOptions
 from groupdocs.redaction.redactions import RegexRedaction, ReplacementOptions
-from groupdocs.pydrawing import Color
+from groupdocs.redaction.options.drawing import Color
 
 
 def redact_whole_paragraph():
@@ -10,7 +10,7 @@ def redact_whole_paragraph():
 
     # Specify the redaction options that match an entire paragraph
     repl_opt = ReplacementOptions(color)
-    reg_red = RegexRedaction("(Lorem(\n|.)+?urna)", repl_opt)
+    reg_red = RegexRedaction("(Delivery(\n|.)+?refunded)", repl_opt)
 
     # Load the document to be redacted
     with Redactor("./sample.pdf") as redactor:

@@ -4,9 +4,10 @@ from groupdocs.redaction.redactions import ExactPhraseRedaction, ReplacementOpti
 
 
 def redact_right_to_left_text():
-    # Specify the redaction options with an Arabic phrase
+    # Specify the redaction options with an Arabic word
     repl_opt = ReplacementOptions("[test]")
     ex_red = ExactPhraseRedaction("انتقد", repl_opt)
+    ex_red.is_right_to_left = True
 
     # Load the document to be redacted
     with Redactor("./arabic.pdf") as redactor:

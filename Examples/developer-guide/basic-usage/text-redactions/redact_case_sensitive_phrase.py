@@ -9,7 +9,7 @@ def redact_case_sensitive_phrase():
 
     # Specify the redaction options
     repl_opt = ReplacementOptions("[personal]")
-    ex_red = ExactPhraseRedaction("John Doe", case_sensitive, repl_opt)
+    ex_red = ExactPhraseRedaction("Emily Johnson", case_sensitive, repl_opt)
 
     # Load the document to be redacted
     with Redactor("./sample.docx") as redactor:

@@ -9,7 +9,7 @@ def load_password_protected_file():
 
     # Specify the redaction options
     repl_opt = ReplacementOptions("[personal]")
-    ex_red = ExactPhraseRedaction("John Doe", repl_opt)
+    ex_red = ExactPhraseRedaction("Emily Johnson", repl_opt)
 
     # Load the password-protected document to be redacted
     with Redactor("./protected.docx", load_opt) as redactor:
